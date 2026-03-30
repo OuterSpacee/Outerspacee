@@ -5,7 +5,6 @@ $ whoami
 ### Ismail Likhon
 
 Solo developer & independent AI researcher.
-*A quiet line of code in a loud universe.*
 
 Dhaka · [synvor.com](https://synvor.com)
 
