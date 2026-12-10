@@ -2,8 +2,6 @@
 
 **Product engineer.** I build software products end to end, from the first design to the release: desktop apps, web apps and developer tools, mostly in Rust and TypeScript.
 
-Dhaka, Bangladesh · Open to product engineering roles in the EU
-
 [synvor.com](https://synvor.com) · [LinkedIn](https://www.linkedin.com/in/ismaillikhon) · [Threads](https://www.threads.com/@ismaillikhon)
 
 ## Open source tools
